@@ -1,0 +1,69 @@
+[00:00:09.767] Server  LOG      ✓ Ready in 6.2s
+[00:05:51.688] Server  LOG      ○ Compiling / ...
+[00:06:18.551] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:18.551] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:18.551] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763292481269}
+[00:06:21.613] Server  LOG      ○ Compiling /api/auth/[...nextauth] ...
+[00:06:37.705] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:07:10.179] Server  ERROR   Error fetching tasks: MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+[00:07:10.187] Server  ERROR   Error fetching tasks: MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+[00:15:13.161] Server  LOG     tasks_task_task []
+[00:15:16.074] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:15:16.074] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:15:16.074] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293018455}
+[00:15:17.995] Server  LOG     tasks_task_task []
+[00:15:18.794] Server  LOG     tasks_task_task []
+[00:15:37.331] Server  LOG     tasks_task_task []
+[00:15:38.726] Server  LOG     tasks_task_task []
+[00:15:44.756] Server  LOG      ○ Compiling /tasks/new ...
+[00:15:48.845] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tasks/new color: rgb(120, 120, 120) color: inherit {"dp":"/tasks/new","o":"http://localhost:3000/tasks/new","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293051608}
+[00:17:09.177] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293131895}
+[00:17:09.328] Server  LOG     tasks_task_task [{...}]
+[00:17:09.589] Server  LOG     tasks_task_task [{...}]
+[00:17:13.525] Server  LOG     tasks_task_task [{...}]
+[00:17:23.374] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tasks/new color: rgb(120, 120, 120) color: inherit {"dp":"/tasks/new","o":"http://localhost:3000/tasks/new","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293146123}
+[00:17:57.145] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293179881}
+[00:17:57.347] Server  LOG     tasks_task_task [{...},{...}]
+[00:17:57.547] Server  LOG     tasks_task_task [{...},{...}]
+[00:18:02.772] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tasks/new color: rgb(120, 120, 120) color: inherit {"dp":"/tasks/new","o":"http://localhost:3000/tasks/new","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293185512}
+[00:18:31.463] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763293214211}
+[00:18:31.741] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:18:31.973] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:26:15.379] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:34:42.793] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:36:25.718] Server  LOG      ✓ Compiled in 2.4s
+[00:36:58.108] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:38:16.043] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:47:13.859] Server  LOG      ✓ Compiled in 1269ms
+[00:47:17.290] Server  LOG      ✓ Compiled in 1188ms
+[00:47:24.617] Server  LOG      ✓ Compiled in 1774ms
+[00:48:02.692] Server  LOG      ✓ Compiled in 3.8s
+[00:48:07.760] Server  LOG      ✓ Compiled in 1290ms
+[00:48:10.163] Server  LOG      ✓ Compiled in 884ms
+[00:48:13.126] Server  LOG      ✓ Compiled in 932ms
+[00:48:18.170] Server  LOG      ✓ Compiled in 1631ms
+[00:48:33.305] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:48:34.377] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:48:36.069] Server  LOG      ✓ Compiled in 4.1s
+[00:48:39.725] Server  LOG      ✓ Compiled in 2.6s
+[00:48:55.623] Server  LOG     tasks_task_task [{...},{...},{...}]
+[00:49:09.167] Server  LOG      ✓ Compiled in 1840ms
+[00:49:13.408] Server  LOG      ✓ Compiled in 1539ms
+[00:49:16.668] Server  LOG      ✓ Compiled in 1181ms
+[00:49:21.055] Server  LOG      ✓ Compiled in 1646ms
+[00:49:26.622] Server  LOG      ✓ Compiled in 2.8s
+[00:49:29.854] Server  LOG      ✓ Compiled in 2.1s
+[00:50:13.416] Server  LOG      ✓ Compiled in 935ms
+[00:50:25.214] Server  LOG      ✓ Compiled in 1288ms
+[00:50:31.607] Server  LOG      ✓ Compiled in 2s
+[00:56:57.173] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:56:57.354] Server  LOG     tasks_task_task [{...},{...},{...}]
+[01:02:39.061] Server  LOG     tasks_task_task [{...},{...},{...}]
+[01:02:43.890] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/tasks/new color: rgb(120, 120, 120) color: inherit {"dp":"/tasks/new","o":"http://localhost:3000/tasks/new","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763295866646}
+[01:04:28.234] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1763295970994}
+[01:04:28.432] Server  LOG     tasks_task_task [{...},{...},{...},{...}]
+[01:04:28.650] Server  LOG     tasks_task_task [{...},{...},{...},{...}]
+[01:04:46.135] Server  LOG     tasks_task_task [{...},{...},{...},{...}]
+[01:05:13.720] Server  LOG     tasks_task_task [{...},{...},{...},{...}]
+[01:06:58.714] Server  LOG     tasks_task_task [{...},{...},{...},{...}]
+[01:07:16.435] Server  LOG     tasks_task_task [{...},{...},{...},{...}]

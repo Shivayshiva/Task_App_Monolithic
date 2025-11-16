@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Lenovo/Downloads/code/app/page.tsx"],"sourcesContent":["// 'use client'\n\nimport { LoginPage } from '@/components/login-page'\n\nexport default function Home() {\n  console.log('Home_HOME_HOME_HOME_HOME',process.env.NEXTAUTH_SECRET);\n\n  console.log(\"next_public_token\",process.env.NEXT_PUBLIC_TOKEN);\n  return (\n    <>\n    {/* <h1>{process.env.NEXTAUTH_SECRET}</h1> */}\n    <h1>Welocome to the home Page</h1>\n    </>\n  )\n}\n\n"],"names":[],"mappings":"AAAA,eAAe;;;;;;;AAIA,SAAS;IACtB,QAAQ,GAAG,CAAC,4BAA2B,QAAQ,GAAG,CAAC,eAAe;IAElE,QAAQ,GAAG,CAAC;IACZ,qBACE;kBAEA,cAAA,8OAAC;sBAAG;;;;;;;AAGR"}}]
+}
